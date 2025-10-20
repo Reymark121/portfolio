@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Card - Rey Mark Ladigohon</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #7b2ff7, #1013b7);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+      width: 250px;
+      text-align: center;
+      background: #0a020e;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4), 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      box-shadow: 0 0 15px rgba(255,255,255,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.08);
+    }
+
+    .card h2 {
+      color: #fff;
+      margin-top: 12px;
+      font-size: 1.3rem;
+      letter-spacing: 0.5px;
+    }
+
+    .card p {
+      margin-top: 15px;
+      color: #fdfdfd;
+      line-height: 1.4;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: opacity 0.4s ease, max-height 0.4s ease;
+    }
+
+    .card:hover p {
+      opacity: 1;
+      max-height: 100px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="mark.jpeg" 
+         alt="Rey Mark Ladigohon">
+    <h2>Rey Mark Ladigohon</h2>
+    <p>IT student passionate about web design, creativity, and digital innovation.</p>
+  </div>
+</body>
+</html>

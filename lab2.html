@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile - Rey Mark Ladigohon</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #0d9488);
+      color: #f9fafb;
+    }
+
+    aside {
+      width: 30%;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      border-right: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    aside img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #06b6d4;
+      margin-bottom: 15px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    aside img:hover {
+      transform: scale(1.1);
+    }
+
+    aside h1 {
+      font-size: 1.8rem;
+      background: linear-gradient(90deg, #67e8f9, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    aside p {
+      font-size: 1rem;
+      color: #e0f2fe;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 25px;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.08);
+      margin-bottom: 25px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-4px);
+    }
+
+    h2 {
+      color: #5eead4;
+      margin-bottom: 10px;
+      border-left: 5px solid #0ea5e9;
+      padding-left: 10px;
+      font-size: 1.4rem;
+    }
+
+    p {
+      font-size: 1.05em;
+      color: #f1f5f9;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #0ea5e9;
+      color: white;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    blockquote {
+      background: rgba(6, 182, 212, 0.1);
+      border-left: 4px solid #06b6d4;
+      padding: 15px;
+      border-radius: 8px;
+      font-style: italic;
+      color: #a5f3fc;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      padding: 10px;
+      font-size: 0.9rem;
+      color: #bae6fd;
+    }
+
+    footer a {
+      color: #22d3ee;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <aside>
+    <img src="mark.jpeg" alt="Profile photo of Rey Mark Ladigohon" />
+    <h1>Rey Mark Ladigohon</h1>
+    <p>Diploma in Information Technology Student<br>Davao del Sur State College</p>
+  </aside>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>I’m an aspiring IT professional who loves exploring technology, learning new skills, and growing through experience and teamwork.</p>
+    </section>
+
+    <section>
+      <h2>Internship Experience</h2>
+      <p><strong>Research Development and Innovation Office</strong><br>July 2025 – August 2026</p>
+      <p>During my on-the-job training, I gained experience using CamScanner for file documentation and signing urgent papers.</p>
+    </section>
+
+    <section>
+      <h2>My Skills</h2>
+      <table>
+        <tr>
+          <th>Skill</th>
+          <th>Level</th>
+        </tr>
+        <tr><td>HTML</td><td>Good</td></tr>
+        <tr><td>CSS</td><td>Good</td></tr>
+        <tr><td>JavaScript</td><td>Average</td></tr>
+        <tr><td>Database</td><td>Average</td></tr>
+        <tr><td>Canva</td><td>Good</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>College:</strong> Davao del Sur State College — Diploma in Information Technology (2025–2026)</p>
+      <p><strong>Senior High:</strong> Matti Senior High School — HUMSS Strand (2022–2023)</p>
+      <p><strong>High School:</strong> Matti National High School (2020–2021)</p>
+      <p><strong>Elementary:</strong> Igpit Elementary School (2014–2015)</p>
+    </section>
+
+    <section>
+      <h2>Favorite Quote</h2>
+      <blockquote>“Success doesn’t come from what you do occasionally, it comes from what you do consistently.”</blockquote>
+    </section>
+  </main>
+
+  <footer>
+    Contact: <a href="mailto:ladigohonreymark5@gmail.com">ladigohonreymark5@gmail.com</a>
+  </footer>
+
+</body>
+</html>
